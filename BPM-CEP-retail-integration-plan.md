@@ -1,0 +1,1 @@
+Predict steps for successful business execution could rely on human factor (team) or BPM analytic framework.  
